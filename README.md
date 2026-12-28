@@ -18,7 +18,7 @@
 
 <span style="color:#A9D7F5;">my favourite toons are tisha and bassie !!</span>
 
-<span style="color:#CBB7F5;">i love drawing, im mostly on pony town !! ♡</span>
+<span style="color:#CBB7F5;">i love drawing, im mostly on pony town !! ♡ c + h freely</span>
 
 </details>
 
