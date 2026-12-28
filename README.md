@@ -1,1 +1,33 @@
-Redoing this
+
+
+<details>
+<summary>🍭</summary>
+
+<span style="color:#FF9EBB;">hello!! i'm pupsie or mewzie </span>
+
+<span style="color:#FFC6A5;">- pronouns: she/they</span>
+
+<span style="color:#FFF0A6;">- interests: dandy's world, pjsk, pepoyo, nekopara</span>
+
+<span style="color:#B8E6CF;">- yume: tisha</span>
+
+</details>
+
+<details>
+<summary>🧁</summary>
+
+<span style="color:#A9D7F5;">my favourite toons are tisha and bassie!!</span>
+
+<span style="color:#CBB7F5;">i love drawing ♡</span>
+
+</details>
+
+<details>
+<summary>🍬</summary>
+
+<span style="color:#FF9EBB;">links:</span>
+
+- 🎀 [strawpage](https://pupicakefetti.straw.page)
+- 🌷 [atabook](https://tishacutie.atabook.org)
+
+</details>
