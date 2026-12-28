@@ -1,4 +1,4 @@
-![Visitors](https://api.visitorbadge.io/api/visitors?path=pup&label=puppy&labelColor=%23dcf2fd&countColor=%23ac87f9&style=flat)
+![Visitors](https://api.visitorbadge.io/api/visitors?path=pup&label=puppy&labelColor=%23dcf2fd&countColor=%23ac87f9&style=flat) <br>
 <img src="./Untitled30_20261228205947.png" width="300">
 <details>
 <summary>🍭</summary>
