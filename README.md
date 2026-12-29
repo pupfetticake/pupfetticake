@@ -9,14 +9,14 @@
 
 <span style="color:#FFF0A6;">- interests: dandy's world, pjsk, pepoyo, nekopara</span>
 
-<span style="color:#B8E6CF;">- yume: tisha ( DOUBLES GO AWAY !!(¬`‸´¬) </span>
+<span style="color:#B8E6CF;">- yume: tisha and boxten ( DOUBLES GO AWAY !!(¬`‸´¬) </span>
 
 </details>
 
 <details>
 <summary>🧁</summary>
 
-<span style="color:#A9D7F5;">my favourite toons are tisha, boxten ( i love him ) and bassie !!</span>
+<span style="color:#A9D7F5;">my favourite toons are tisha, boxten and bassie !!</span>
 
 <span style="color:#CBB7F5;">i love drawing, im mostly on pony town !! ♡ c + h freely</span>
 
