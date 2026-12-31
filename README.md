@@ -9,7 +9,7 @@
 
 <span style="color:#FFF0A6;">- interests: dandy's world, pjsk, pepoyo, nekopara</span>
 
-<span style="color:#B8E6CF;">- yume: tisha and boxten ( DOUBLES GO AWAY !!(¬`‸´¬) </span>
+<span style="color:#B8E6CF;">- yume: tisha ( DOUBLES GO AWAY !!(¬`‸´¬) </span>
 
 </details>
 
